@@ -1,7 +1,4 @@
-const DATA = await fetch(new URL('./occupations.json', import.meta.url)).then(response => {
-  if (!response.ok) throw new Error('No se pudo cargar el inventario de ocupaciones.');
-  return response.json();
-});
+const DATA = window.NEXUS_OCCUPATIONS;
 const $=id=>document.getElementById(id),screens=['home','setup','catalog','respondDone','proLogin','proPanel','reportScreen'];
 const CHOICE={'me-interesa':'Me interesa','indiferente':'Indiferente','no-conozco':'No conozco'};
 const ASPECTS=['Actividades y tareas cotidianas','Posibilidades de salida laboral','Ingresos económicos','Forma y ambiente de trabajo','Aporte a personas o comunidad','Autonomía y posibilidad de emprender','Duración y modalidad de la formación','Estabilidad y flexibilidad'];
