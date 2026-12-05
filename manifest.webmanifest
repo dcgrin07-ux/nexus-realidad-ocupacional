@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "Nexus Vocacional · Realidad Ocupacional",
+  "short_name": "Realidad Ocupacional",
+  "description": "Exploración de intereses, prioridades y motivos ocupacionales.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#100a1c",
+  "theme_color": "#180b2d",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
